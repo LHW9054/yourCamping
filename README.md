@@ -2,13 +2,7 @@
 
 # BearCamping
 
-<img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC">
-<img src="https://img.shields.io/badge/MyBatis-B71C1C?style=flat-square" alt="MyBatis">
-<img src="https://img.shields.io/badge/JSP%20%2F%20Servlet-3F6FB8?style=flat-square" alt="JSP / Servlet">
-<img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery">
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-<img src="https://img.shields.io/badge/Oracle-C74634?style=flat-square" alt="Oracle">
+<img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC"> <img src="https://img.shields.io/badge/MyBatis-B71C1C?style=flat-square" alt="MyBatis"> <img src="https://img.shields.io/badge/JSP%20%2F%20Servlet-3F6FB8?style=flat-square" alt="JSP / Servlet"> <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery"> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"> <img src="https://img.shields.io/badge/Oracle-C74634?style=flat-square" alt="Oracle">
 
 [日本語](#日本語) | [한국어](#한국어)
 
